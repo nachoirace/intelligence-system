@@ -1,0 +1,14 @@
+[
+  {"pregunta": "¿Cuántas unidades se vendieron en 2025?", "docs": ["VENT-2025"], "filtros": {"tipo": "ventas", "anio": 2025}},
+  {"pregunta": "¿Por qué cayeron las ventas en el tercer trimestre de 2025?", "docs": ["VENT-2025"], "filtros": {"tipo": "ventas", "anio": 2025}},
+  {"pregunta": "¿Cuál fue el precio promedio de venta en 2024?", "docs": ["VENT-2024"], "filtros": {"tipo": "ventas", "anio": 2024}},
+  {"pregunta": "¿Qué opinaban los clientes de los auriculares en 2024?", "docs": ["RES-2024"], "filtros": {"tipo": "resenas", "anio": 2024}},
+  {"pregunta": "¿Cuáles fueron los motivos de devolución en 2025?", "docs": ["DEV-2025"], "filtros": {"tipo": "postventa", "anio": 2025}},
+  {"pregunta": "¿Cuánto le cuesta a la empresa reemplazar una unidad en garantía?", "docs": ["POL-GARANTIA"], "filtros": {"tipo": "politica"}},
+  {"pregunta": "¿Cuánto se invirtió en la campaña de Black Friday?", "docs": ["MKT-2025"], "filtros": {"tipo": "marketing"}},
+  {"pregunta": "¿Qué participación de mercado tuvo Aura X?", "docs": ["COMP-2025"], "filtros": {"tipo": "mercado"}},
+  {"pregunta": "¿Cuántas horas dura la batería?", "docs": ["PROD-AURAX"], "filtros": {"tipo": "producto"}},
+  {"pregunta": "¿Qué hizo la competencia con sus precios?", "docs": ["COMP-2025"], "filtros": {"tipo": "mercado"}},
+  {"pregunta": "¿Cuántos días tiene el cliente para arrepentirse de la compra?", "docs": ["POL-GARANTIA"], "filtros": {"tipo": "politica"}},
+  {"pregunta": "¿Cuánto se gastó en publicidad en redes sociales en 2024?", "docs": ["MKT-2024"], "filtros": {"tipo": "marketing", "anio": 2024}}
+]
